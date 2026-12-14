@@ -12,7 +12,7 @@ export default function ChangePasswordForm() {
 
   useEffect(() => {
     if (state?.success) {
-      const timer = setTimeout(() => router.push('/welcome'), 3000);
+      const timer = setTimeout(() => router.push('/welcomemot'), 3000);
       return () => clearTimeout(timer);
     }
   }, [state?.success, router]);
